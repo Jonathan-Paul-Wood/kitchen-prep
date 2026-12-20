@@ -1,0 +1,12 @@
+.git
+.env
+data
+node_modules
+dist
+__pycache__
+*.db
+tests/results
+*.bak
+.next
+.ruff_cache
+*.tar.gz

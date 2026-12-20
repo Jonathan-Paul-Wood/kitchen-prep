@@ -1,0 +1,314 @@
+{
+  "foods": [
+    {
+      "fdc": "167747",
+      "name": "Lemon juice",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "167762",
+      "name": "Strawberries",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "168409",
+      "name": "Cucumber",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "168462",
+      "name": "Spinach",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "168917",
+      "name": "Cooked quinoa",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "169230",
+      "name": "Garlic",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "169640",
+      "name": "Honey",
+      "tags": "Vegetarian"
+    },
+    {
+      "fdc": "170393",
+      "name": "Carrots",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "170457",
+      "name": "Tomatoes",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "171287",
+      "name": "Egg",
+      "tags": "Egg, Vegetarian"
+    },
+    {
+      "fdc": "171413",
+      "name": "Olive oil",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "171705",
+      "name": "Avocado",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "171711",
+      "name": "Blueberries",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "172470",
+      "name": "Peanut butter",
+      "tags": "Peanut, Vegan, Vegetarian"
+    },
+    {
+      "fdc": "173420",
+      "name": "Feta",
+      "tags": "Dairy, Vegetarian"
+    },
+    {
+      "fdc": "173757",
+      "name": "Cooked chickpeas",
+      "tags": "Vegan, Vegetarian"
+    },
+    {
+      "fdc": "173944",
+      "name": "Banana",
+      "tags": "Vegan, Vegetarian"
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Lemon quinoa bowl",
+      "tags": "Main, Lunch, Vegan",
+      "minutes": 15,
+      "lines": [
+        {
+          "id": 5,
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "id": 16,
+          "qty": 140,
+          "unit": "g"
+        },
+        {
+          "id": 12,
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "id": 4,
+          "qty": 60,
+          "unit": "g"
+        },
+        {
+          "id": 1,
+          "qty": 25,
+          "unit": "g"
+        },
+        {
+          "id": 11,
+          "qty": 15,
+          "unit": "g"
+        }
+      ],
+      "instructions": "1. Whisk lemon and oil together. Toss half through the cooked quinoa and chickpeas.\n\n2. Layer over spinach. Slice avocado on top and drizzle over the rest of the dressing.",
+      "yield": 2
+    },
+    {
+      "name": "Greek garden salad",
+      "tags": "Side, Vegetarian",
+      "minutes": 10,
+      "lines": [
+        {
+          "id": 3,
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "id": 9,
+          "qty": 220,
+          "unit": "g"
+        },
+        {
+          "id": 15,
+          "qty": 70,
+          "unit": "g"
+        },
+        {
+          "id": 11,
+          "qty": 15,
+          "unit": "g"
+        },
+        {
+          "id": 1,
+          "qty": 15,
+          "unit": "g"
+        }
+      ],
+      "instructions": "1. Cut cucumber and tomatoes into bite-sized pieces.\n\n2. Toss with lemon and olive oil. Crumble feta over the salad.",
+      "yield": 2
+    },
+    {
+      "name": "Berry banana swirl",
+      "tags": "Breakfast, Vegan",
+      "minutes": 5,
+      "lines": [
+        {
+          "id": 17,
+          "qty": 220,
+          "unit": "g"
+        },
+        {
+          "id": 2,
+          "qty": 180,
+          "unit": "g"
+        },
+        {
+          "id": 13,
+          "qty": 80,
+          "unit": "g"
+        },
+        {
+          "id": 14,
+          "qty": 30,
+          "unit": "g"
+        }
+      ],
+      "instructions": "1. Peel and slice the bananas. Freeze the slices ahead for a thicker texture.\n\n2. Blend with strawberries and a splash of water. Top with blueberries and swirl in peanut butter.",
+      "yield": 2
+    },
+    {
+      "name": "Spinach & feta scramble",
+      "tags": "Breakfast, Vegetarian",
+      "minutes": 12,
+      "lines": [
+        {
+          "id": 10,
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "id": 4,
+          "qty": 90,
+          "unit": "g"
+        },
+        {
+          "id": 15,
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "id": 11,
+          "qty": 8,
+          "unit": "g"
+        }
+      ],
+      "instructions": "1. Wilt spinach in olive oil over medium heat. Beat eggs in a bowl.\n\n2. Pour in eggs, add crumbled feta and fold gently until fully cooked.",
+      "yield": 2
+    },
+    {
+      "name": "Honey roasted carrots",
+      "tags": "Side, Vegetarian",
+      "minutes": 30,
+      "lines": [
+        {
+          "id": 8,
+          "qty": 400,
+          "unit": "g"
+        },
+        {
+          "id": 7,
+          "qty": 18,
+          "unit": "g"
+        },
+        {
+          "id": 11,
+          "qty": 14,
+          "unit": "g"
+        },
+        {
+          "id": 6,
+          "qty": 5,
+          "unit": "g"
+        }
+      ],
+      "instructions": "1. Heat oven to 425°F (220°C). Cut carrots lengthwise and toss with oil.\n\n2. Roast for 20 minutes. Stir in honey and minced garlic and roast until tender, about 5 more minutes.",
+      "yield": 2
+    },
+    {
+      "name": "Chickpea avocado mash",
+      "tags": "Lunch, Vegan",
+      "minutes": 8,
+      "lines": [
+        {
+          "id": 16,
+          "qty": 240,
+          "unit": "g"
+        },
+        {
+          "id": 12,
+          "qty": 150,
+          "unit": "g"
+        },
+        {
+          "id": 1,
+          "qty": 18,
+          "unit": "g"
+        },
+        {
+          "id": 6,
+          "qty": 3,
+          "unit": "g"
+        },
+        {
+          "id": 3,
+          "qty": 180,
+          "unit": "g"
+        }
+      ],
+      "instructions": "1. Crush garlic into lemon juice. Mash together with avocado and chickpeas.\n\n2. Cut cucumber into thick rounds and spoon the mash on top.",
+      "yield": 2
+    },
+    {
+      "name": "Summer berry cups",
+      "tags": "Dessert, Vegetarian",
+      "minutes": 10,
+      "lines": [
+        {
+          "id": 2,
+          "qty": 240,
+          "unit": "g"
+        },
+        {
+          "id": 13,
+          "qty": 140,
+          "unit": "g"
+        },
+        {
+          "id": 7,
+          "qty": 15,
+          "unit": "g"
+        },
+        {
+          "id": 1,
+          "qty": 10,
+          "unit": "g"
+        }
+      ],
+      "instructions": "1. Quarter strawberries and mix with blueberries.\n\n2. Stir honey and lemon together. Toss with berries and chill before serving.",
+      "yield": 2
+    }
+  ]
+}
